@@ -8,9 +8,9 @@ import { getFirestore } from "firebase/firestore";
 // Your web app's Firebase configuration
 const firebaseConfig = {
   "projectId": "scarlet-link",
-  "appId": "1:912035249933:web:54a83d30ab23a4b9313a44",
+  "appId":,
   "storageBucket": "scarlet-link.firebasestorage.app",
-  "apiKey": "AIzaSyCQ47sTLmNr9xPMKsmzFkbPNuatWUndcfA",
+  "apiKey":,
   "authDomain": "scarlet-link.firebaseapp.com",
   "measurementId": "",
   "messagingSenderId": "912035249933"
